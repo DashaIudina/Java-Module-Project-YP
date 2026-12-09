@@ -51,6 +51,7 @@ public class Main { //в этом классе считывание пользо
                 break;
             }
             Drive.addCar(markaAuto, speed);
+            Drive.printLeader();
         }
         }
      }
